@@ -34,3 +34,8 @@
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?logo=cisco&logoColor=white)
+
+### 🏅 Certs
+
+[`CCNA: Introduction to Networks`](https://www.credly.com/badges/7360af21-4525-46d8-ac42-dd8e8a61d9e7)
