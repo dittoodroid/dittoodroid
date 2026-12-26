@@ -1,16 +1,36 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Hazim 👋</h1>
 
-<!--
-**dittoodroid/dittoodroid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Developer & IT undergraduate at <b>IIUM</b> 🇲🇾<br/>
+  I build full-stack web, mobile & data/AI apps that turn messy data into useful tools.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ Right now
+
+- 🏃 **Building PulseRecovery & Kinex**, health and endurance analytics apps for heart-rate recovery and running telemetry.
+- 🎓 **Undergraduate at IIUM**
+
+### 🚀 Things I've built
+
+| | |
+|---|---|
+| ❤️ **[PulseRecovery](https://github.com/dittoodroid/PulseRecovery-FYP)** | Offline-capable React PWA that turns Apple Health exports into heart-rate recovery analytics, readiness scores, and an AI Trainer. |
+| 🏃 **Kinex** | AI-driven post-run cardiovascular fatigue analytics for runners using Strava telemetry and LSTM cardiac drift detection. |
+| 📊 **DataLens** | Automated data analytics & decision-support app (Next.js + Flutter) that cleans sales CSV/XLSX exports, builds KPI dashboards, and forecasts revenue. |
+| 🧠 **Customer Segmentation System** | End-to-end Python ML pipeline with RFM feature engineering, K-Means clustering, KNN, and Decision Trees. |
+
+### 🧰 Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
