@@ -9,7 +9,7 @@
 
 ### ⚡ Right now
 
-- 🏃 **Building PulseRecovery & Kinex**, health and endurance analytics apps for heart-rate recovery and running telemetry.
+- 🏃 **Building [PulseRecovery](https://github.com/dittoodroid/PulseRecovery-FYP)**, a health and recovery analytics PWA for Apple Health heart-rate telemetry.
 - 🎓 **Undergraduate at IIUM**
 
 ### 🚀 Things I've built
@@ -17,9 +17,7 @@
 | | |
 |---|---|
 | ❤️ **[PulseRecovery](https://github.com/dittoodroid/PulseRecovery-FYP)** | Offline-capable React PWA that turns Apple Health exports into heart-rate recovery analytics, readiness scores, and an AI Trainer. |
-| 🏃 **Kinex** | AI-driven post-run cardiovascular fatigue analytics for runners using Strava telemetry and LSTM cardiac drift detection. |
-| 📊 **DataLens** | Automated data analytics & decision-support app (Next.js + Flutter) that cleans sales CSV/XLSX exports, builds KPI dashboards, and forecasts revenue. |
-| 🧠 **Customer Segmentation System** | End-to-end Python ML pipeline with RFM feature engineering, K-Means clustering, KNN, and Decision Trees. |
+| 🧠 **[Customer Segmentation System](https://github.com/dittoodroid/customer-segmentation-system)** | End-to-end Python ML pipeline with RFM feature engineering, K-Means clustering, KNN, and Decision Trees. |
 
 ### 🧰 Stack
 
