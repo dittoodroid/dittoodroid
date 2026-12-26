@@ -18,6 +18,7 @@
 |---|---|
 | ❤️ **[PulseRecovery](https://github.com/dittoodroid/PulseRecovery-FYP)** | Offline-capable React PWA that turns Apple Health exports into heart-rate recovery analytics, readiness scores, and an AI Trainer. |
 | 🧠 **[Customer Segmentation System](https://github.com/dittoodroid/customer-segmentation-system)** | End-to-end Python ML pipeline with RFM feature engineering, K-Means clustering, KNN, and Decision Trees. |
+| 📊 **[India's Urban Mobility](https://github.com/dittoodroid/india-urban-mobility-tableau)** | Interactive Tableau dashboard & Python EDA analyzing ride demand, surge pricing, city revenue, and 24-hour traffic delays. |
 
 ### 🧰 Stack
 
@@ -32,3 +33,4 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white)
